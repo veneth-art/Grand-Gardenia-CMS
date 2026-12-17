@@ -3,20 +3,25 @@ import { Header } from "../../components/navigation/header";
 import { Footer } from "../../components/navigation/footer";
 import { Card } from "../../components/ui/card";
 import { Button } from "../../components/ui/button";
-import { StatusBadge } from "../../components/ui/status-badge";
 
 const rooms = [
   {
-    name: "SAMPLE ROOM NAME",
-    description: "SAMPLE short description",
-    occupancy: "SAMPLE occupancy",
-    priceBasis: "SAMPLE price basis (INR)",
+    name: "Standard Room",
+    description: "Comfortable accommodation with essential amenities.",
+    occupancy: "Up to 2 guests",
+    priceBasis: "Rates available on enquiry",
   },
   {
-    name: "SAMPLE ROOM NAME",
-    description: "SAMPLE short description",
-    occupancy: "SAMPLE occupancy",
-    priceBasis: "SAMPLE price basis (INR)",
+    name: "Deluxe Room",
+    description: "Spacious room with upgraded amenities and views.",
+    occupancy: "Up to 2 guests",
+    priceBasis: "Rates available on enquiry",
+  },
+  {
+    name: "Suite",
+    description: "Premium accommodation with separate living area.",
+    occupancy: "Up to 4 guests",
+    priceBasis: "Rates available on enquiry",
   },
 ];
 
@@ -36,7 +41,8 @@ export default function Rooms() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Rooms</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Choose from our range of comfortable accommodations, each designed
+            with your comfort in mind. All room rates are available on enquiry.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -62,7 +68,7 @@ export default function Rooms() {
                     {room.priceBasis}
                   </p>
                   <Button asChild className="w-full">
-                    <Link href="/booking">View details</Link>
+                    <Link href="/booking">Enquire about this room</Link>
                   </Button>
                 </div>
               </Card>

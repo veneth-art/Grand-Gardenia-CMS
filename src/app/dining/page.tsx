@@ -5,8 +5,16 @@ import { Card } from "../../components/ui/card";
 import { Button } from "../../components/ui/button";
 
 const venues = [
-  { name: "SAMPLE VENUE NAME", cuisine: "SAMPLE cuisine", hours: "SAMPLE hours" },
-  { name: "SAMPLE VENUE NAME", cuisine: "SAMPLE cuisine", hours: "SAMPLE hours" },
+  {
+    name: "Main Restaurant",
+    cuisine: "International cuisine",
+    hours: "Breakfast, lunch, and dinner",
+  },
+  {
+    name: "Lounge Bar",
+    cuisine: "Light meals and beverages",
+    hours: "Afternoon and evening service",
+  },
 ];
 
 export default function Dining() {
@@ -25,7 +33,8 @@ export default function Dining() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Dining</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Enjoy on-site dining with a range of options for every occasion,
+            from casual meals to evening drinks.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2">

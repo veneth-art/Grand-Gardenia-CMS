@@ -7,23 +7,23 @@ import { StatusBadge } from "../components/ui/status-badge";
 
 const highlights = [
   {
-    title: "SAMPLE Rooms",
-    description: "SAMPLE short description",
+    title: "Guest Rooms",
+    description: "Comfortable accommodations for every stay.",
     link: "/rooms",
   },
   {
-    title: "SAMPLE Dining",
-    description: "SAMPLE short description",
+    title: "Dining",
+    description: "On-site restaurant and bar service.",
     link: "/dining",
   },
   {
-    title: "SAMPLE Events",
-    description: "SAMPLE short description",
+    title: "Events",
+    description: "Meeting and event spaces for gatherings of all sizes.",
     link: "/events",
   },
   {
-    title: "SAMPLE Offers",
-    description: "SAMPLE short description",
+    title: "Offers",
+    description: "Special packages and seasonal promotions.",
     link: "/offers",
   },
 ];
@@ -54,10 +54,10 @@ export default function Home() {
             <div className="relative z-10 max-w-7xl mx-auto grid max-w-2xl md:grid-cols-2 md:gap-8 md:py-24 lg:py-32">
               <div className="mt-16 md:mt-24 lg:mt-0 md:max-w-xl lg:w-fit">
                 <h1 className="text-4xl font-bold tracking-tight text-primary">
-                  SAMPLE HEADLINE
+                  Welcome to Grand Gardenia
                 </h1>
                 <p className="mt-4 text-lg text-muted-foreground">
-                  SAMPLE supporting sentence
+                  Comfortable stays, thoughtful service, and a convenient location for your visit.
                 </p>
                 <div className="mt-6 flex flex-col sm:flex-row gap-3">
                   <Link
@@ -112,7 +112,7 @@ export default function Home() {
         <section className="px-4 py-12 bg-accent/10">
           <div className="max-w-7xl mx-auto rounded-tight border border-input p-8">
             <p className="text-lg text-muted-foreground">
-              "SAMPLE: Send us a booking enquiry. This is a request, not a confirmed booking."
+              Ready to plan your stay? Submit a booking enquiry and our team will respond to your request.
             </p>
             <div className="mt-6 flex justify-center">
               <Button asChild>
@@ -125,9 +125,9 @@ export default function Home() {
         <section className="px-4 py-12">
           <div className="max-w-7xl mx-auto grid gap-8 md:grid-cols-2 items-center">
             <div>
-              <h3 className="text-lg font-semibold">Location / Contact Summary</h3>
+              <h3 className="text-lg font-semibold">Contact Us</h3>
               <p className="text-sm text-muted-foreground">
-                Address: SAMPLE
+                Visit our contact page for location, phone, and email details.
               </p>
               <Link
                 href="/contact"

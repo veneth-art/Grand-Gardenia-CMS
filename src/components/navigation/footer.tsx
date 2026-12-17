@@ -33,9 +33,16 @@ export function Footer() {
             <div>
               <h3 className="text-sm font-semibold">Contact</h3>
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-                <li>Address: SAMPLE</li>
-                <li>Phone: SAMPLE</li>
-                <li>Email: SAMPLE</li>
+                <li>
+                  <Link href="/contact" className="hover:text-accent transition-colors">
+                    Visit contact page for location
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="hover:text-accent transition-colors">
+                    Phone and email details
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -44,20 +51,20 @@ export function Footer() {
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
                 <li>Privacy</li>
                 <li>Terms</li>
-                <li>Consent/Accessibility info (placement pending)</li>
+                <li>Accessibility information</li>
               </ul>
             </div>
 
             <div>
               <h3 className="text-sm font-semibold">Social</h3>
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-                <li>Social links (scope pending)</li>
+                <li>Follow us for updates</li>
               </ul>
             </div>
           </div>
 
           <div className="mt-8 border-t border-input pt-8 text-xs text-muted-foreground">
-            (c) SAMPLE YEAR SAMPLE HOTEL NAME
+            (c) 2026 Grand Gardenia
           </div>
         </div>
       </div>

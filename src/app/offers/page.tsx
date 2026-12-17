@@ -5,8 +5,18 @@ import { Card } from "../../components/ui/card";
 import { Button } from "../../components/ui/button";
 
 const offers = [
-  { title: "SAMPLE OFFER TITLE", validity: "SAMPLE validity", priceBasis: "SAMPLE price basis (INR)", terms: "SAMPLE terms summary" },
-  { title: "SAMPLE OFFER TITLE", validity: "SAMPLE validity", priceBasis: "SAMPLE price basis (INR)", terms: "SAMPLE terms summary" },
+  {
+    title: "Weekend Stay Package",
+    validity: "Available on selected dates",
+    priceBasis: "Rates available on enquiry",
+    terms: "Subject to availability. Enquire for details.",
+  },
+  {
+    title: "Extended Stay Offer",
+    validity: "Available for stays of 3+ nights",
+    priceBasis: "Rates available on enquiry",
+    terms: "Subject to availability. Enquire for details.",
+  },
 ];
 
 export default function Offers() {
@@ -25,7 +35,8 @@ export default function Offers() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Offers</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Explore our current offers and packages. All offers are handled as
+            enquiries — contact us for rates and availability.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2">

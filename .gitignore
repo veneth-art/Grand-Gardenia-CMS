@@ -128,3 +128,14 @@ project-docs/
 
 .vscode/
 .idea/
+
+#superbase
+.supabase/
+
+#strapi
+.strapi/
+
+#prisma
+.prisma/
+
+.env

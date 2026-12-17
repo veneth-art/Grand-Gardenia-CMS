@@ -5,8 +5,14 @@ import { Card } from "../../components/ui/card";
 import { Button } from "../../components/ui/button";
 
 const events = [
-  { name: "SAMPLE EVENT TYPE / SPACE", description: "SAMPLE capacity / description" },
-  { name: "SAMPLE EVENT TYPE / SPACE", description: "SAMPLE capacity / description" },
+  {
+    name: "Meeting Room",
+    description: "Flexible space for business meetings and workshops.",
+  },
+  {
+    name: "Event Hall",
+    description: "Large venue for celebrations and group gatherings.",
+  },
 ];
 
 export default function Events() {
@@ -25,7 +31,8 @@ export default function Events() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Events</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Host your next gathering with us. We offer versatile event spaces
+            suitable for business meetings, celebrations, and group occasions.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2">
@@ -43,7 +50,7 @@ export default function Events() {
                   <h3 className="text-lg font-semibold">{event.name}</h3>
                   <p className="text-sm text-muted-foreground">{event.description}</p>
                   <Button asChild className="w-full">
-                    <Link href="/booking">View details</Link>
+                    <Link href="/booking">Plan your event</Link>
                   </Button>
                 </div>
               </Card>
@@ -52,7 +59,7 @@ export default function Events() {
 
           <div className="mt-8 flex justify-center">
             <Button asChild variant="outline">
-              <Link href="/booking">Plan your event</Link>
+              <Link href="/booking">Submit an event enquiry</Link>
             </Button>
           </div>
         </div>

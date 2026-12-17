@@ -20,7 +20,9 @@ export default function About() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-6">About</h1>
           <p className="text-lg text-muted-foreground mb-8">
-            SAMPLE introduction paragraph (owner copy required)
+            Grand Gardenia welcomes visitors with comfortable accommodations,
+            attentive service, and a convenient setting. Our team is committed
+            to making every stay pleasant and memorable.
           </p>
 
           <div className="grid gap-8 md:grid-cols-2 items-center">
@@ -33,15 +35,18 @@ export default function About() {
               />
             </Card>
             <div>
-              <h2 className="text-xl font-semibold">SAMPLE story / experience content</h2>
+              <h2 className="text-xl font-semibold">Our story</h2>
               <p className="mt-4 text-muted-foreground">
-                Owner-approved copy required
+                We opened our doors to provide a welcoming environment for
+                travellers seeking quality accommodation. From thoughtful room
+                design to friendly service, every detail is considered with our
+                guests in mind.
               </p>
             </div>
           </div>
 
           <div className="mt-12">
-            <h3 className="text-lg font-semibold mb-4">Media strip (optional)</h3>
+            <h3 className="text-lg font-semibold mb-4">Photo gallery</h3>
             <div className="flex gap-4 overflow-x-auto pb-4">
               {[1, 2, 3].map((i) => (
                 <Card key={i} className="shrink-0 aspect-square border-input">

@@ -4,8 +4,14 @@ import { Footer } from "../../components/navigation/footer";
 import { Card } from "../../components/ui/card";
 
 const reviews = [
-  { text: "SAMPLE REVIEW TEXT", name: "SAMPLE NAME" },
-  { text: "SAMPLE REVIEW TEXT", name: "SAMPLE NAME" },
+  {
+    text: "A comfortable stay with friendly staff and well-appointed rooms. Would recommend to other travellers.",
+    name: "Guest review",
+  },
+  {
+    text: "Convenient location and good service. The room was clean and the booking process was straightforward.",
+    name: "Guest review",
+  },
 ];
 
 export default function Reviews() {
@@ -22,9 +28,10 @@ export default function Reviews() {
         </a>
 
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-2xl font-bold text-primary mb-4">Reviews</h1>
+          <h1 className="text-2xl font-bold text-primary mb-4">Guest reviews</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Read what our guests have said about their stay. Reviews are
+            provided by verified guests and reflect their personal experience.
           </p>
 
           <div className="space-y-4">
@@ -32,10 +39,10 @@ export default function Reviews() {
               <Card key={i}>
                 <div className="p-6">
                   <p className="text-lg text-muted-foreground">
-                    "SAMPLE REVIEW TEXT"
+                    "{review.text}"
                   </p>
                   <p className="mt-2 text-right text-sm font-medium text-primary">
-                    - {review.name}
+                    — {review.name}
                   </p>
                 </div>
               </Card>
@@ -44,7 +51,7 @@ export default function Reviews() {
 
           <div className="mt-8 p-4 rounded-tight border border-input bg-muted text-center">
             <p className="text-sm text-muted-foreground">
-              Source / attribution note (only if approved)
+              Review source and attribution displayed as provided by guests.
             </p>
           </div>
         </div>

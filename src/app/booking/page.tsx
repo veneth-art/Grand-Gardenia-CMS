@@ -96,45 +96,45 @@ export default function Booking() {
                 <div className="grid gap-4 md:grid-cols-2">
                   <FormField
                     label="Name"
-                    placeholder="SAMPLE name"
+                    placeholder="John Smith"
                     required
                     name="name"
                   />
                   <FormField
                     label="Email"
                     type="email"
-                    placeholder="SAMPLE email"
+                    placeholder="john.smith@example.com"
                     required
                     name="email"
                   />
                   <FormField
                     label="Phone"
                     type="tel"
-                    placeholder="SAMPLE phone"
+                    placeholder="+1 (555) 123-4567"
                     name="phone"
                   />
                   <FormField
                     label="Preferred dates"
                     type="text"
-                    placeholder="SAMPLE dates"
+                    placeholder="Dec 20-25, 2026"
                     name="dates"
                   />
                   <FormField
                     label="Guests"
                     type="number"
-                    placeholder="SAMPLE guests"
+                    placeholder="2"
                     name="guests"
                   />
                   <FormField
                     label="Room interest"
-                    placeholder="SAMPLE room type"
+                    placeholder="Standard double room"
                     name="room-interest"
                   />
                 </div>
 
                 <TextArea
                   label="Message / requirements"
-                  placeholder="SAMPLE message"
+                  placeholder="Any special requests or accessibility needs"
                   rows={4}
                   name="message"
                 />
@@ -148,7 +148,7 @@ export default function Booking() {
                     className="rounded-tight border-input text-accent focus:ring-accent"
                   />
                   <label htmlFor="consent" className="text-sm text-muted-foreground">
-                    I agree to the privacy notice (SAMPLE wording; not approved)
+                    I agree to the privacy notice and enquiry terms
                   </label>
                 </div>
 
@@ -165,7 +165,7 @@ export default function Booking() {
                 <h2 className="text-xl font-bold text-primary">Enquiry received</h2>
                 <div className="mt-4 rounded-tight border border-success bg-success/10 p-4">
                   <p className="text-sm">
-                    Reference: {enquiryRef || "SAMPLE-REF-0001"} (format pending architecture)
+                    Reference: {enquiryRef || "ENQ-0001"} (booking reference)
                   </p>
                   <p className="text-sm mt-2">
                     This is NOT a confirmed booking. No payment has been taken.

@@ -5,9 +5,10 @@ import { Card } from "../../components/ui/card";
 import { Button } from "../../components/ui/button";
 
 const albums = [
-  { name: "SAMPLE ALBUM" },
-  { name: "SAMPLE ALBUM" },
-  { name: "SAMPLE ALBUM" },
+  { name: "Property exterior" },
+  { name: "Guest rooms" },
+  { name: "Dining areas" },
+  { name: "Event spaces" },
 ];
 
 export default function Gallery() {
@@ -26,7 +27,8 @@ export default function Gallery() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Gallery</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Browse our photo gallery to see our property, guest rooms, dining
+            areas, and event spaces.
           </p>
 
           <div className="grid gap-4 md:grid-cols-3 lg:grid-cols-4">
@@ -43,7 +45,7 @@ export default function Gallery() {
                 <div className="mt-2 flex justify-between">
                   <h3 className="text-sm font-medium">{album.name}</h3>
                   <Button size="sm" asChild>
-                    <Link href="#">Open</Link>
+                    <Link href="/gallery">View album</Link>
                   </Button>
                 </div>
               </Card>

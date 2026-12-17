@@ -20,7 +20,8 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Contact</h1>
           <p className="text-muted-foreground mb-8">
-            SAMPLE introduction (owner copy required)
+            Have a question or need help planning your stay? Get in touch with
+            our team using the details below or submit a booking enquiry.
           </p>
 
           <div className="grid gap-8 md:grid-cols-2">
@@ -28,10 +29,19 @@ export default function Contact() {
               <div className="p-6">
                 <h3 className="text-lg font-semibold mb-4">Contact details</h3>
                 <ul className="space-y-3 text-sm text-muted-foreground">
-                  <li>Address: SAMPLE</li>
-                  <li>Phone: SAMPLE</li>
-                  <li>Email: SAMPLE</li>
-                  <li>Social: SAMPLE</li>
+                  <li>
+                    <Link href="/contact" className="hover:text-accent transition-colors">
+                      Visit our contact page for location details
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/contact" className="hover:text-accent transition-colors">
+                      Phone and email information
+                    </Link>
+                  </li>
+                  <li>
+                    Follow us for updates and announcements
+                  </li>
                 </ul>
               </div>
             </Card>
@@ -47,7 +57,7 @@ export default function Contact() {
               </div>
               <div className="p-6">
                 <p className="text-sm text-muted-foreground">
-                  Map placeholder - provider pending
+                  Map integration pending service configuration.
                 </p>
               </div>
             </Card>
@@ -55,11 +65,12 @@ export default function Contact() {
 
           <div className="mt-12">
             <h3 className="text-lg font-semibold mb-4">
-              Contact / enquiry form area (scope pending)
+              Submit a booking enquiry
             </h3>
             <div className="rounded-tight border border-input bg-muted p-6 text-center">
               <p className="text-sm text-muted-foreground">
-                SAMPLE: Use the booking enquiry form
+                Use our booking enquiry form to request information about your
+                stay. This is an enquiry only — no payment is taken online.
               </p>
               <Button asChild className="mt-4">
                 <Link href="/booking">Submit an enquiry</Link>
