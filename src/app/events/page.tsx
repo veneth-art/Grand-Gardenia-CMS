@@ -6,12 +6,16 @@ import { Button } from "../../components/ui/button";
 
 const events = [
   {
-    name: "Meeting Room",
-    description: "Flexible space for business meetings and workshops.",
+    name: "Lotus Hall",
+    description: "2,200 sq. ft. Floating: 400 | Theatre: 200 | Cluster: 125 | Classroom: 120 | Boardroom: 60 | U-Shape: 50 | Leaf Service: 100",
   },
   {
-    name: "Event Hall",
-    description: "Large venue for celebrations and group gatherings.",
+    name: "Tulip Hall",
+    description: "1,100 sq. ft. Floating: 100 | Theatre: 70 | Cluster: 40 | Classroom: 40 | Boardroom: 35 | U-Shape: 30 | Leaf Service: 50",
+  },
+  {
+    name: "Arcadia Hall",
+    description: "425 sq. ft. Floating: 100 | Theatre: 40 | Cluster: 25 | Classroom: 30 | Boardroom: 25 | U-Shape: 25 | Leaf Service: 30",
   },
 ];
 
@@ -29,10 +33,12 @@ export default function Events() {
         </a>
 
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-2xl font-bold text-primary mb-4">Events</h1>
+          <h1 className="text-2xl font-bold text-primary mb-4">Events & Banquets</h1>
           <p className="text-muted-foreground mb-8">
-            Host your next gathering with us. We offer versatile event spaces
-            suitable for business meetings, celebrations, and group occasions.
+            Host your wedding, reception, corporate meeting, or social gathering
+            in one of our three customizable indoor halls. Catering is provided
+            by Kannappa Restaurant, with projectors and AV equipment available
+            on request.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2">

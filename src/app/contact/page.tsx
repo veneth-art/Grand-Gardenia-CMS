@@ -21,26 +21,35 @@ export default function Contact() {
           <h1 className="text-2xl font-bold text-primary mb-4">Contact</h1>
           <p className="text-muted-foreground mb-8">
             Have a question or need help planning your stay? Get in touch with
-            our team using the details below or submit a booking enquiry.
+            our reservations team using the details below or submit a booking
+            enquiry.
           </p>
 
           <div className="grid gap-8 md:grid-cols-2">
             <Card>
               <div className="p-6">
-                <h3 className="text-lg font-semibold mb-4">Contact details</h3>
+                <h3 className="text-lg font-semibold mb-4">Contact Details</h3>
                 <ul className="space-y-3 text-sm text-muted-foreground">
                   <li>
-                    <Link href="/contact" className="hover:text-accent transition-colors">
-                      Visit our contact page for location details
-                    </Link>
+                    <strong>Address:</strong>
+                    Grand Gardenia, Junction, 22-25, Chennai–Theni Hwy,
+                    Mannarpuram, Sangillyandapuram, Tiruchirappalli,
+                    Tamil Nadu 620020, India
                   </li>
                   <li>
-                    <Link href="/contact" className="hover:text-accent transition-colors">
-                      Phone and email information
-                    </Link>
+                    <strong>Mobile / Reservations:</strong>
+                    +91 95856 44000 | +91 95856 77000 | +91 95856 55000
                   </li>
                   <li>
-                    Follow us for updates and announcements
+                    <strong>Landline:</strong> +91 431 404 5000
+                  </li>
+                  <li>
+                    <strong>Email:</strong>
+                    reservations@grandgardenia.com
+                  </li>
+                  <li>
+                    <strong>Website:</strong>
+                    https://www.grandgardenia.com/
                   </li>
                 </ul>
               </div>
@@ -65,7 +74,7 @@ export default function Contact() {
 
           <div className="mt-12">
             <h3 className="text-lg font-semibold mb-4">
-              Submit a booking enquiry
+              Submit a Booking Enquiry
             </h3>
             <div className="rounded-tight border border-input bg-muted p-6 text-center">
               <p className="text-sm text-muted-foreground">

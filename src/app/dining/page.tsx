@@ -6,14 +6,19 @@ import { Button } from "../../components/ui/button";
 
 const venues = [
   {
-    name: "Main Restaurant",
-    cuisine: "International cuisine",
-    hours: "Breakfast, lunch, and dinner",
+    name: "Kannappa Restaurant",
+    cuisine: "100% Halal Chettinad cuisine, South Indian, North Indian, and Chinese",
+    hours: "12:00 PM – 11:00 PM daily",
   },
   {
-    name: "Lounge Bar",
-    cuisine: "Light meals and beverages",
-    hours: "Afternoon and evening service",
+    name: "Palm Tree Rooftop Restaurant",
+    cuisine: "Multi-cuisine dining with panoramic city views",
+    hours: "Breakfast 7:00 AM – 10:00 AM; evening à la carte dinner",
+  },
+  {
+    name: "Cedar House Lounge Bar",
+    cuisine: "Beers, spirits, cocktails, and bar snacks",
+    hours: "11:00 AM – 11:00 PM daily",
   },
 ];
 
@@ -33,8 +38,10 @@ export default function Dining() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Dining</h1>
           <p className="text-muted-foreground mb-8">
-            Enjoy on-site dining with a range of options for every occasion,
-            from casual meals to evening drinks.
+            Enjoy on-site dining across three venues — from authentic Chettinad
+            cuisine at Kannappa Restaurant to rooftop dining at Palm Tree and
+            evening drinks at Cedar House Lounge Bar. 24-hour room service is
+            also available.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2">

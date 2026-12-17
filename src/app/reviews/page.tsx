@@ -28,7 +28,7 @@ export default function Reviews() {
         </a>
 
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-2xl font-bold text-primary mb-4">Guest reviews</h1>
+          <h1 className="text-2xl font-bold text-primary mb-4">Guest Reviews</h1>
           <p className="text-muted-foreground mb-8">
             Read what our guests have said about their stay. Reviews are
             provided by verified guests and reflect their personal experience.

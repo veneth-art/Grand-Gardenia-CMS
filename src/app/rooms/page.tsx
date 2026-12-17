@@ -6,22 +6,16 @@ import { Button } from "../../components/ui/button";
 
 const rooms = [
   {
-    name: "Standard Room",
-    description: "Comfortable accommodation with essential amenities.",
-    occupancy: "Up to 2 guests",
-    priceBasis: "Rates available on enquiry",
-  },
-  {
-    name: "Deluxe Room",
-    description: "Spacious room with upgraded amenities and views.",
-    occupancy: "Up to 2 guests",
-    priceBasis: "Rates available on enquiry",
-  },
-  {
-    name: "Suite",
-    description: "Premium accommodation with separate living area.",
+    name: "Executive Room",
+    description: "242–250 sq. ft. air-conditioned room with 1 Queen/King bed or 2 Twin beds, accommodates up to 4 guests.",
     occupancy: "Up to 4 guests",
-    priceBasis: "Rates available on enquiry",
+    priceBasis: "₹3,473 – ₹4,200 per night",
+  },
+  {
+    name: "Grand Suite",
+    description: "408 sq. ft. suite with 1 King bed and separate living/dining area with sofa bed, accommodates up to 3 adults & 1 child.",
+    occupancy: "Up to 3 adults & 1 child",
+    priceBasis: "₹6,100 – ₹6,300 per night",
   },
 ];
 
@@ -41,8 +35,11 @@ export default function Rooms() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Rooms</h1>
           <p className="text-muted-foreground mb-8">
-            Choose from our range of comfortable accommodations, each designed
-            with your comfort in mind. All room rates are available on enquiry.
+            Choose from our range of comfortable accommodations, all air-conditioned
+            and equipped with modern amenities. Complimentary daily buffet breakfast
+            at Palm Tree rooftop restaurant, free high-speed Wi-Fi, daily housekeeping,
+            morning newspaper, bottled mineral water, free toiletries, and free
+            on-site self-parking are included for all guests.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

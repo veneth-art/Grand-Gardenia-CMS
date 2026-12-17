@@ -35,8 +35,9 @@ export default function Offers() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold text-primary mb-4">Offers</h1>
           <p className="text-muted-foreground mb-8">
-            Explore our current offers and packages. All offers are handled as
-            enquiries — contact us for rates and availability.
+            Explore our current offers and packages. Book directly at
+            grandgardenia.com for an extra 5% member discount, flexible payment
+            options, and free cancellation up to 24 hours before check-in.
           </p>
 
           <div className="grid gap-6 md:grid-cols-2">

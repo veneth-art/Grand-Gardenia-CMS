@@ -18,18 +18,20 @@ export default function About() {
         </a>
 
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-2xl font-bold text-primary mb-6">About</h1>
+          <h1 className="text-2xl font-bold text-primary mb-6">About Grand Gardenia</h1>
           <p className="text-lg text-muted-foreground mb-8">
-            Grand Gardenia welcomes visitors with comfortable accommodations,
-            attentive service, and a convenient setting. Our team is committed
-            to making every stay pleasant and memorable.
+            Grand Gardenia is a premier 3-star business and leisure hotel in
+            Tiruchirappalli, Tamil Nadu. Operated alongside the Hotel Kannappa
+            hospitality group, we offer 38 air-conditioned rooms, 3 indoor
+            banquet/conference halls, and 3 dining/lounge venues — designed for
+            both business travellers and leisure guests.
           </p>
 
           <div className="grid gap-8 md:grid-cols-2 items-center">
             <Card className="aspect-square">
               <img
                 src="/placeholder.svg"
-                alt=""
+                alt="Grand Gardenia hotel exterior"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -37,10 +39,12 @@ export default function About() {
             <div>
               <h2 className="text-xl font-semibold">Our story</h2>
               <p className="mt-4 text-muted-foreground">
-                We opened our doors to provide a welcoming environment for
-                travellers seeking quality accommodation. From thoughtful room
-                design to friendly service, every detail is considered with our
-                guests in mind.
+                Located at Junction, 22-25, Chennai–Theni Hwy, Mannarpuram,
+                Sangillyandapuram, Tiruchirappalli, Tamil Nadu 620020, our
+                hotel sits just 5 km from Tiruchirappalli International Airport
+                (TRZ) and 1.5–2 km from Tiruchirappalli Junction Railway
+                Station. Nearby attractions include Our Lady’s Cathedral, Rock
+                Fort Temple, and Srirangam Temple.
               </p>
             </div>
           </div>

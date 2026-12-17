@@ -7,24 +7,24 @@ import { StatusBadge } from "../components/ui/status-badge";
 
 const highlights = [
   {
-    title: "Guest Rooms",
-    description: "Comfortable accommodations for every stay.",
+    title: "Executive Rooms",
+    description: "242–250 sq. ft. rooms with Queen/King or Twin beds, up to ₹4,200/night.",
     link: "/rooms",
   },
   {
-    title: "Dining",
-    description: "On-site restaurant and bar service.",
+    title: "Grand Suites",
+    description: "408 sq. ft. suites with King bed, living area, up to ₹6,300/night.",
+    link: "/rooms",
+  },
+  {
+    title: "Dining & Bar",
+    description: "Kannappa Restaurant, Palm Tree rooftop, and Cedar House Lounge Bar.",
     link: "/dining",
   },
   {
-    title: "Events",
-    description: "Meeting and event spaces for gatherings of all sizes.",
+    title: "Banquet Halls",
+    description: "Lotus, Tulip, and Arcadia halls for weddings and events.",
     link: "/events",
-  },
-  {
-    title: "Offers",
-    description: "Special packages and seasonal promotions.",
-    link: "/offers",
   },
 ];
 
@@ -57,7 +57,9 @@ export default function Home() {
                   Welcome to Grand Gardenia
                 </h1>
                 <p className="mt-4 text-lg text-muted-foreground">
-                  Comfortable stays, thoughtful service, and a convenient location for your visit.
+                  A premier 3-star business and leisure hotel in Tiruchirappalli,
+                  Tamil Nadu. Comfortable stays, thoughtful service, and a
+                  convenient location near Trichy Airport and Railway Station.
                 </p>
                 <div className="mt-6 flex flex-col sm:flex-row gap-3">
                   <Link
@@ -112,7 +114,8 @@ export default function Home() {
         <section className="px-4 py-12 bg-accent/10">
           <div className="max-w-7xl mx-auto rounded-tight border border-input p-8">
             <p className="text-lg text-muted-foreground">
-              Ready to plan your stay? Submit a booking enquiry and our team will respond to your request.
+              Ready to plan your stay? Submit a booking enquiry and our team
+              will respond to your request.
             </p>
             <div className="mt-6 flex justify-center">
               <Button asChild>
@@ -127,7 +130,8 @@ export default function Home() {
             <div>
               <h3 className="text-lg font-semibold">Contact Us</h3>
               <p className="text-sm text-muted-foreground">
-                Visit our contact page for location, phone, and email details.
+                Reservations: +91 95856 44000 |
+                reservations@grandgardenia.com
               </p>
               <Link
                 href="/contact"
