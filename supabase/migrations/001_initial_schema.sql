@@ -23,17 +23,14 @@ create table if not exists public.booking_enquiries (
   updated_at timestamptz default now()
 );
 
--- Row Level Security for booking_enquiries
 alter table public.booking_enquiries enable row level security;
 
--- Public can insert enquiries (no select)
 create policy "Public can insert booking enquiries"
   on public.booking_enquiries
   for insert
   to anon
   with check (true);
 
--- Authenticated staff can read and update enquiries
 create policy "Authenticated staff can manage booking enquiries"
   on public.booking_enquiries
   for all
