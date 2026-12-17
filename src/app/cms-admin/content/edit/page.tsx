@@ -34,7 +34,7 @@ export default function ContentEditor() {
               <div className="p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h1 className="text-lg font-bold text-primary">
-                    Edit: SAMPLE TITLE
+                    Edit Content Item
                   </h1>
                   <Button variant="outline" size="sm" asChild>
                     <Link href="/cms-admin/content/preview">Preview</Link>
@@ -49,7 +49,7 @@ export default function ContentEditor() {
                   </Button>
                 </div>
                 <div className="flex items-center gap-2 mb-6 text-xs text-muted-foreground">
-                  <span>Unsaved changes indicator: SAMPLE</span>
+                  <span>Unsaved changes indicator: None</span>
                 </div>
 
                 <FormField label="Title (required)" placeholder="Page title" name="title" />

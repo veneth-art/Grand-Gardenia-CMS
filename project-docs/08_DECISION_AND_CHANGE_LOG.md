@@ -28,14 +28,19 @@ Use this document to record formal decisions. Update it only when the project ow
 | GG-INT-002 | Seven integration categories: WhatsApp Business, Resend, Google Maps Embed, Google Analytics 4, Google Search Console, Google Calendar, official social platform links/APIs | APPROVED | No payment gateway; no paid integration commitment |
 | GG-BACKUP-002 | Advanced backup: RPO 24 hours, target RTO 24 hours, daily backup, 7-day daily retention, 4-week weekly retention, 3-month monthly retention, encrypted off-site backups, monthly restore verification | APPROVED | Supabase Free does not provide automatic backups; independent backup procedures required |
 | GG-BUDGET-002 | Strict zero-budget architecture; free-tier services only; free-tier limits, backup limitations, provider restrictions identified | APPROVED | No paid subscriptions, paid APIs, paid infrastructure, paid domains, or automatic paid upgrades without explicit approval |
+| GG-BRAND-001 | Brand assets: official Grand Gardenia logo, colours, typography, photography; replaceable placeholders where official assets unavailable | APPROVED | Brand pack not yet supplied; sample content labelled as such only |
+| GG-PRIVACY-001 | Consent standard: explicit purpose-specific consent and privacy controls aligned with Indian data protection law; consent records, notice versions, withdrawal handling, retention policies, customer data access restrictions | APPROVED | Consent standard aligned with applicable Indian data protection law |
+| GG-INTEGRATION-001 | Integration failure UX: resilient failure handling for all external integrations; preserve enquiries, clear error messages, retry options, admin alerts, failure logs, manual fallback workflows; failures must not prevent core CMS functionality | APPROVED | Generic failure-state pattern for form submission and notifications |
+| GG-DOCS-001 | Canonical documentation location: Grand Gardenia CMS Git repository as single source of truth; structured docs/ directory with version history, document ownership, approval records | APPROVED | project-docs/ treated as working copy; docs/ directory structure proposed |
+| GG-ARCH-001 | Architecture artefacts: 14 required artefacts covering system context, high-level architecture, components, database, APIs, authentication, RBAC, booking workflow, integrations, failure handling, backup and recovery, deployment, security threat modelling, data lifecycle | APPROVED | Required before implementation; separate D0 readiness task batch |
 
 ## 2. Open decisions / missing authoritative details
 
-All open decisions from Section 2 have been formally resolved and recorded in Section 1 (see GG-CMS-001 through GG-BUDGET-002). The following items remain outside the approved scope and require separate explicit approval before any work proceeds:
+All open decisions from Section 2 have been formally resolved and recorded in Section 1 (see GG-CMS-001 through GG-ARCH-001). The following items remain outside the approved scope and require separate explicit approval before any work proceeds:
 
-- Hotel-approved brand assets, logo, colors, photography, copy, room details, facilities, prices, policies, and contact details (brand pack not yet supplied; sample content labelled as such only)
-- Verified Cloudflare/Supabase free-tier capacity assumptions (free-tier feasibility self-assessed against published provider terms; not independently verified with providers)
-- Final deployment topology and rollback procedure (requires separate explicit approval before any production deployment)
+- Actual brand assets (logo files, colour values, typography files, photography) — GG-BRAND-001 establishes the approach (use official assets; replaceable placeholders where unavailable) but the actual brand pack has not been supplied
+- Independent verification of Cloudflare/Supabase free-tier capacity against live provider terms (GG-BUDGET-002 self-assessed against published terms; not independently verified)
+- Final deployment topology and rollback procedure (GG-ARCH-001 approves the architecture artefacts requirement; the actual artefacts must be produced as a separate D0 readiness task)
 
 ## 3. Change request template
 
